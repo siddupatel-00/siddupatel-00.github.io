@@ -92,6 +92,17 @@ export default function RootLayout({
           defer
           src="https://muhehefast.vercel.app/t.js?site=s_7a53e875e06c2aa2043c5dea"
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.webAnalytics=window.webAnalytics||function(){(window.webAnalytics.q=window.webAnalytics.q||[]).push(arguments)};",
+          }}
+        />
+        <script
+          defer
+          data-website-id="6p025w250h263g6v"
+          src="https://web-analytics.muhehe.workers.dev/js/script.js"
+        />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} font-sans w-full antialiased`}
