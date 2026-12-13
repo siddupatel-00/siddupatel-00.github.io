@@ -7,8 +7,8 @@ import type { Metadata } from "next"
 import Image from "next/image"
 
 export const metadata: Metadata = {
-  title: "Accounts | Chiru Chiru",
-  description: "Connect with Chiru Chiru on social platforms and email.",
+  title: "Accounts | Siddu",
+  description: "Connect with Siddu on social platforms and email.",
 }
 
 export default function AccountsPage() {

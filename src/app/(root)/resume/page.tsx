@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Resume | Chiru Chiru",
-  description: "Resume of Chiru Chiru",
+  title: "Resume | Siddu",
+  description: "Resume of Siddu",
 }
 
 export default function ResumePage() {

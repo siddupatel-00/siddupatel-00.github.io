@@ -1,14 +1,14 @@
 import { USER } from "./user"
 
 export const SITE_INFO = {
-  siteName: "Chiru Chiru | AI Product Builder",
+  siteName: "Siddu | AI Product Builder",
   url: "https://siddupatel-00.github.io",
-  name: "Chiru Chiru",
+  name: "Siddu",
   description:
-    "Portfolio of Chiru Chiru — AI Product Builder shipping clean, neat, end-to-end web products with modern web technologies and AI.",
+    "Portfolio of Siddu — AI Product Builder shipping clean, neat, end-to-end web products with modern web technologies and AI.",
   ogImage: "/assets/siddu-preview-card.png",
   keywords: [
-    "Chiru Chiru",
+    "Siddu",
     "AI Product Builder",
     "Python",
     "Web Development",

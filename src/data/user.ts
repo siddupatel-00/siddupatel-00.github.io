@@ -1,10 +1,10 @@
 export const USER = {
-  name: "CHIRU CHIRU",
+  name: "SIDDU",
   email: "siddusurishetti@gmail.com",
   avatar: "/assets/pfp-muhehe.jpeg",
-  firstName: "Chiru",
-  lastName: "Chiru",
-  fullName: "Chiru Chiru",
+  firstName: "Siddu",
+  lastName: "",
+  fullName: "Siddu",
   username: "siddupatel-00",
   gender: "Male",
   socials: [
